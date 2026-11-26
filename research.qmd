@@ -10,10 +10,8 @@ subtitle: "Coastal communities of northern Patagonia: who lives there, who eats 
 
 ## Study *system*
 
-::: split
-![Study area: San Antonio Bay and the San Matías Gulf, northern Patagonia](img/figs/study-area.jpg){.lightbox .on-cream}
+![San Antonio Bay and the San Matías Gulf, showing tidal flats and main localities](img/figs/study-area.png){.lightbox .on-cream}
 
-::: {}
 **San Antonio Bay** is a hypersaline, macrotidal coastal bay on the San Matías
 Gulf (Río Negro, Argentina). Tides empty and refill its channels twice a day,
 temperature swings strongly between seasons, and an artisanal fishery has
@@ -25,8 +23,6 @@ are assembled, how stable they are, and how people and ecosystems are linked.
 ::: chips
 [Functional diversity]{.chip} [Community assembly]{.chip} [Food webs]{.chip}
 [Fisheries]{.chip} [Oceanographic fronts]{.chip}
-:::
-:::
 :::
 
 ## Research *lines*
