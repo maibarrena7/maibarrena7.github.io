@@ -1,17 +1,10 @@
 [
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching & Mentoring",
-    "section": "",
-    "text": "2024 – present\n    \n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo\n    I prepare step-by-step worked solutions to exams so students can follow the reasoning, not just the answer.\n  \n  \n    2016 – 2018\n    \n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo\n  \n  \n    2016\n    \n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo"
-  },
-  {
     "objectID": "teaching.html#university-teaching",
     "href": "teaching.html#university-teaching",
     "title": "Teaching & Mentoring",
-    "section": "",
-    "text": "2024 – present\n    \n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo\n    I prepare step-by-step worked solutions to exams so students can follow the reasoning, not just the answer.\n  \n  \n    2016 – 2018\n    \n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo\n  \n  \n    2016\n    \n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo"
+    "section": "University teaching",
+    "text": "University teaching\n\n  \n    2024 – present\n    Teaching Assistant · Mathematics I\n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo\n    I prepare step-by-step worked solutions to exams so students can follow the reasoning, not just the answer.\n  \n  \n    2016 – 2018\n    Student Teaching Assistant · History and Philosophy of Science\n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo\n  \n  \n    2016\n    Student Teaching Assistant · Invertebrates I\n    BSc in Marine Biology, Faculty of Marine Sciences, UNCo"
   },
   {
     "objectID": "teaching.html#mentoring",
@@ -65,37 +58,37 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Maité A. Barrena",
+    "title": "\nMaitéBarrena\n",
     "section": "",
-    "text": "Marine ecologist · Open science instructor · Ocean data steward\n    San Antonio Oeste, northern Patagonia, Argentina\n    \n      Research\n      CV\n      GitHub\n      ResearchGate\n      LinkedIn\n      Email"
+    "text": "Marine ecologist · Patagonia, Argentina\n\n\nI study how coastal fish and invertebrate communities of northern Patagonia are assembled and change through time, and how we can make ecological data easier to trust and reuse.\n\nOpen to postdoctoral opportunities\n\nResearch CV GitHub ResearchGate LinkedIn Email\n\n\n\n\n\n\n\n\n\n\n\nPapers\n\n8\n\n\npublished, in press & in review\n\n\n\nTalks\n\n9\n\n\nconference presentations\n\n\n\nOpen science\n\n12\n\n\ntrainings & certifications\n\n\n\nMentoring\n\n3\n\n\nstudents supervised\n\n\n\n\n\n\n\n01 · About\n\n\nI’m a marine ecologist (she/her) finishing my PhD at the National University of Comahue and a CONICET doctoral fellow at the Faculty of Marine Sciences and CIMAS in San Antonio Oeste, northern Patagonia.\nI study how coastal fish and invertebrate assemblages of San Antonio Bay are assembled and how they change through time: which species and traits pass the environmental filters of a highly variable bay, how they are connected in food webs, and how all of this relates to the local artisanal fishery.\nI also care deeply about how we do science. I trained as an open science instructor at the LMU Open Science Center, I’m an Ocean Data Steward, and I’m moving toward metascience in marine ecology: studying how ecological data are collected, reported and shared.\n\nCoastal community ecology Functional diversity Trophic ecology Artisanal fisheries Metascience Reproducibility FAIR data R & Quarto\n\n\n\n\n\n  \n  \n    San Antonio Bay\n    Patagonian coasts as a natural laboratory for community ecology, and ecology as a laboratory for better science.\n  \n\n\n\n02 · Affiliations\n\n\nLaboratory of Biodiversity and Ecosystem Services (LABSE) · Faculty of Marine Sciences (FACIMAR), National University of Comahue · CIMAS–CONICET · San Antonio Oeste, Río Negro, Argentina.\n\n  \n  \n\n\n\n\n\n03 · Education\n\n\n\n  \n    2022 – 2027 · thesis under review\n    \n    Bariloche Regional University Centre, National University of Comahue · CONICET doctoral fellowship\n    Fish and invertebrate assemblages of San Antonio Bay through time: drivers of their composition, trophic ecology and artisanal fishery.\n    Supervisors: M.A. Narvarte & R.A. González\n  \n  \n    2012 – 2022\n    \n    Faculty of Marine Sciences, National University of Comahue\n    Seasonal and ontogenetic variation in the acanthocephalan community of the Patagonian blennie (Eleginops maclovinus) in San Antonio Bay.\n    Supervisors: M.A. Narvarte & J.S. Hernández-Orts\n  \n\n\n\n\n\n04 · Open science\n\n\n\n  Open Science Instructor Training & Summer SchoolLMU Munich · 2026\n  BIH · CharitéMeta-Science Summer SchoolBerlin · 2026\n  Ocean Data Stewardship TrainingIntertidal Agency · 2026\n  Train-the-Trainer: ReproducibilityiRISE · 2026\n  Fish-PACE HackWeekNOAA Fisheries & NASA PACE · 2026\n  Member & Code ClubSORTEE · 2025 – present\n\nMore on open science →\n\n\n\n\n05 · Fun fact\n\nWhen I started my degree in marine biology I said “I’m never going to work with fish, they smell”. 😂"
   },
   {
     "objectID": "index.html#hi-im-mai",
     "href": "index.html#hi-im-mai",
-    "title": "Maité A. Barrena",
-    "section": "Hi, I’m Mai 🌊",
-    "text": "Hi, I’m Mai 🌊\n\nI’m a marine ecologist (she/her) finishing my PhD at the National University of Comahue and a CONICET doctoral fellow at the Faculty of Marine Sciences and CIMAS in San Antonio Oeste, northern Patagonia.\n\nI study how coastal fish and invertebrate assemblages of San Antonio Bay are assembled and how they change through time: which species and traits pass the environmental filters of a highly variable bay, how they are connected in food webs, and how all of this relates to the local artisanal fishery.\nI also care deeply about how we do science. I trained as an open science instructor at the LMU Open Science Center, I’m an Ocean Data Steward, and I’m moving toward metascience in marine ecology: studying how ecological data are collected, reported and shared, so they can be trusted and reused.\nOpen to postdoctoral opportunities Coastal community ecology Functional diversity Trophic ecology Artisanal fisheries Metascience Reproducibility FAIR data R & Quarto\n\n  8papers & manuscripts\n  9conference presentations\n  12open science trainings\n  3students mentored"
+    "title": "\nMaitéBarrena\n",
+    "section": "",
+    "text": "I’m a marine ecologist (she/her) finishing my PhD at the National University of Comahue and a CONICET doctoral fellow at the Faculty of Marine Sciences and CIMAS in San Antonio Oeste, northern Patagonia.\nI study how coastal fish and invertebrate assemblages of San Antonio Bay are assembled and how they change through time: which species and traits pass the environmental filters of a highly variable bay, how they are connected in food webs, and how all of this relates to the local artisanal fishery.\nI also care deeply about how we do science. I trained as an open science instructor at the LMU Open Science Center, I’m an Ocean Data Steward, and I’m moving toward metascience in marine ecology: studying how ecological data are collected, reported and shared.\n\nCoastal community ecology Functional diversity Trophic ecology Artisanal fisheries Metascience Reproducibility FAIR data R & Quarto"
   },
   {
     "objectID": "index.html#where-i-work",
     "href": "index.html#where-i-work",
-    "title": "Maité A. Barrena",
-    "section": "Where I work",
-    "text": "Where I work\n\n  \n  \n\n\nLaboratory of Biodiversity and Ecosystem Services (LABSE) · Faculty of Marine Sciences (FACIMAR), National University of Comahue · CIMAS–CONICET\n\n\n  \n    Using Patagonian coastal systems as a natural laboratory for community ecology, and ecology as a laboratory for better science."
+    "title": "\nMaitéBarrena\n",
+    "section": "",
+    "text": "Laboratory of Biodiversity and Ecosystem Services (LABSE) · Faculty of Marine Sciences (FACIMAR), National University of Comahue · CIMAS–CONICET · San Antonio Oeste, Río Negro, Argentina."
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Maité A. Barrena",
-    "section": "Education",
-    "text": "Education\n\n  \n    2022 – 2027 · thesis under review\n    PhD in Biology\n    Bariloche Regional University Centre, National University of Comahue · CONICET doctoral fellowship\n    Fish and invertebrate assemblages of San Antonio Bay through time: drivers of their composition, trophic ecology and artisanal fishery.\n    Supervisors: M.A. Narvarte & R.A. González\n  \n  \n    2012 – 2022\n    BSc (Licentiate, 5-year degree) in Marine Biology\n    Faculty of Marine Sciences, National University of Comahue\n    Seasonal and ontogenetic variation in the acanthocephalan community of the Patagonian blennie (Eleginops maclovinus) in San Antonio Bay.\n    Supervisors: M.A. Narvarte & J.S. Hernández-Orts"
+    "objectID": "index.html#academic-path",
+    "href": "index.html#academic-path",
+    "title": "\nMaitéBarrena\n",
+    "section": "",
+    "text": "2022 – 2027 · thesis under review\n    \n    Bariloche Regional University Centre, National University of Comahue · CONICET doctoral fellowship\n    Fish and invertebrate assemblages of San Antonio Bay through time: drivers of their composition, trophic ecology and artisanal fishery.\n    Supervisors: M.A. Narvarte & R.A. González\n  \n  \n    2012 – 2022\n    \n    Faculty of Marine Sciences, National University of Comahue\n    Seasonal and ontogenetic variation in the acanthocephalan community of the Patagonian blennie (Eleginops maclovinus) in San Antonio Bay.\n    Supervisors: M.A. Narvarte & J.S. Hernández-Orts"
   },
   {
-    "objectID": "index.html#open-science-training",
-    "href": "index.html#open-science-training",
-    "title": "Maité A. Barrena",
-    "section": "Open science training",
-    "text": "Open science training\n\n  Open Science Instructor Training & Summer SchoolLMU Munich · 2026\n  BIHMeta-Science Summer SchoolBerlin Institute of Health at Charité · 2026\n  Ocean Data Stewardship TrainingIntertidal Agency · 2026\n  Train-the-Trainer: ReproducibilityiRISE · 2026\n  Member & Code ClubSORTEE · 2025 – present\n  Fish-PACE HackWeekNOAA Fisheries & NASA PACE · 2026\n\n\nFun fact: when I started my degree in marine biology I said “I’m never going to work with fish, they smell”. 😂"
+    "objectID": "index.html#training-communities",
+    "href": "index.html#training-communities",
+    "title": "\nMaitéBarrena\n",
+    "section": "",
+    "text": "Open Science Instructor Training & Summer SchoolLMU Munich · 2026\n  BIH · CharitéMeta-Science Summer SchoolBerlin · 2026\n  Ocean Data Stewardship TrainingIntertidal Agency · 2026\n  Train-the-Trainer: ReproducibilityiRISE · 2026\n  Fish-PACE HackWeekNOAA Fisheries & NASA PACE · 2026\n  Member & Code ClubSORTEE · 2025 – present\n\nMore on open science →"
   },
   {
     "objectID": "cv.html",
@@ -193,35 +186,28 @@
     "href": "gallery.html#data-visualization",
     "title": "Gallery",
     "section": "Data visualization",
-    "text": "Data visualization\n\n\n\n\n\n\nFunctional space and functional trajectories of the fish assemblage of San Antonio Bay across two years of surveys.\n\n\n\n\n\n\n\nTaxonomic and functional β-diversity between consecutive surveys, partitioned into turnover and nestedness.\n\n\n\n\n\n\n\n\n\nConceptual model: how hierarchical filtering from the San Matías Gulf to San Antonio Bay, and seasonal turnover, produce a persistent functional core.\n\n\n\n\n\n\n\nFunctional trophic network: links between predator guilds and prey functional groups, weighted by mean %IRI.\n\n\n\n\n\n\n\n\n\nCalibrated chlorophyll-a across stations and density classes of the San Antonio Bay – San Matías Gulf front, by season.\n\n\n\n\n\n\n\nRLQ ordination linking PACE satellite phytoplankton variables to fish functional traits (Fish-PACE HackWeek 2026)."
+    "text": "Data visualization\n\n\n\n\n\n\n\nFunctional space and functional trajectories of the fish assemblage of San Antonio Bay across two years of surveys.\n\n\n\n\n\n\n\nTaxonomic and functional β-diversity between consecutive surveys, partitioned into turnover and nestedness.\n\n\n\n\n\n\n\n\n\nConceptual model: how hierarchical filtering from the San Matías Gulf to San Antonio Bay, and seasonal turnover, produce a persistent functional core.\n\n\n\n\n\n\n\nFunctional trophic network: links between predator guilds and prey functional groups, weighted by mean %IRI.\n\n\n\n\n\n\n\n\n\nCalibrated chlorophyll-a across stations and density classes of the San Antonio Bay – San Matías Gulf front, by season.\n\n\n\n\n\n\n\nRLQ ordination linking PACE satellite phytoplankton variables to fish functional traits (Fish-PACE HackWeek 2026)."
   },
   {
     "objectID": "gallery.html#from-the-field",
     "href": "gallery.html#from-the-field",
     "title": "Gallery",
     "section": "From the field",
-    "text": "From the field\nThese paintings are made from my own fieldwork photos in San Antonio Bay.\n\n\n\n\n\n\nSunset over the bay\n\n\n\n\n\n\n\nHeading out to sample\n\n\n\n\n\n\n\nArtisanal fishers at work\n\n\n\n\n\n\n\n\n\nPatagonian steppe at dusk\n\n\n\n\n\n\n\nFieldwork day\n\n\n\n\n\n\n\nStudy area"
-  },
-  {
-    "objectID": "open-science.html",
-    "href": "open-science.html",
-    "title": "Open Science & Research Data",
-    "section": "",
-    "text": "Ecology relies more and more on long-term monitoring, satellite products and large shared datasets. Whether those data can be trusted and reused depends on how we organise, document and report our work.\n\nI want to help close that gap in marine ecology in two ways: by teaching practical, reproducible workflows to fellow researchers, and by studying research practices themselves (metascience). I’m especially interested in data editing and data stewardship for ecological journals and observatories."
+    "text": "From the field\nThese paintings are made from my own fieldwork photos in San Antonio Bay.\n\n\n\n\n\n\n\nSunset over the bay\n\n\n\n\n\n\n\nHeading out to sample\n\n\n\n\n\n\n\nArtisanal fishers at work\n\n\n\n\n\n\n\n\n\nPatagonian steppe at dusk\n\n\n\n\n\n\n\nFieldwork day"
   },
   {
     "objectID": "open-science.html#why-it-matters-to-me",
     "href": "open-science.html#why-it-matters-to-me",
     "title": "Open Science & Research Data",
-    "section": "",
-    "text": "Ecology relies more and more on long-term monitoring, satellite products and large shared datasets. Whether those data can be trusted and reused depends on how we organise, document and report our work.\n\nI want to help close that gap in marine ecology in two ways: by teaching practical, reproducible workflows to fellow researchers, and by studying research practices themselves (metascience). I’m especially interested in data editing and data stewardship for ecological journals and observatories."
+    "section": "Why it matters to me",
+    "text": "Why it matters to me\n\n\n\nEcology relies more and more on long-term monitoring, satellite products and large shared datasets. Whether those data can be trusted and reused depends on how we organise, document and report our work.\n\nI want to help close that gap in marine ecology in two ways: by teaching practical, reproducible workflows to fellow researchers, and by studying research practices themselves (metascience). I’m especially interested in data editing and data stewardship for ecological journals and observatories."
   },
   {
-    "objectID": "open-science.html#teaching-from-messy-folders-to-reproducible-research",
-    "href": "open-science.html#teaching-from-messy-folders-to-reproducible-research",
+    "objectID": "open-science.html#teaching-reproducibility",
+    "href": "open-science.html#teaching-reproducibility",
     "title": "Open Science & Research Data",
-    "section": "Teaching: From Messy Folders to Reproducible Research",
-    "text": "Teaching: From Messy Folders to Reproducible Research\n\n  \n    \n    \n  \n  \n    WorkshopFaculty of Marine Sciences, UNCo · taught in Spanish\n    From Messy Folders to Reproducible Research: Organising Research Projects in R\n    A six-session, in-person workshop on organising, documenting and version-controlling research projects in R, with a simulated example project that goes from chaos to order. Developed for my instructor certification at the LMU Open Science Center. Licensed CC BY-SA 4.0.\n    Workshop website · Materials on GitHub"
+    "section": "Teaching reproducibility",
+    "text": "Teaching reproducibility\n\n  \n    \n    \n  \n  \n    WorkshopFaculty of Marine Sciences, UNCo · taught in Spanish\n    From Messy Folders to Reproducible Research: Organising Research Projects in R\n    A six-session, in-person workshop on organising, documenting and version-controlling research projects in R, with a simulated example project that goes from chaos to order. Developed for my instructor certification at the LMU Open Science Center. Licensed CC BY-SA 4.0.\n    Workshop website · Materials on GitHub"
   },
   {
     "objectID": "open-science.html#metascience",
@@ -238,25 +224,18 @@
     "text": "Training & communities\n\n  Open Science Instructor Training (Track 2) & Practical Open Science Summer School (Track 1)LMU Munich · Sep 2026\n  BIHMeta-Science Summer School: Designing Studies to Improve ResearchBerlin Institute of Health at Charité · 2026\n  Ocean Data Stewardship Training ProgramIntertidal Agency · Spring 2026\n  Train-the-Trainer: Introduction to Reproducibility · Preregistration & preprint reviewiRISE · Feb 2026\n  Nebula Program (OLS × NASA TOPS), 4th cohortJul 2026\n  NASA TOPSOpen Science 101NASA Science Mission Directorate · Jul 2026\n  MetaDocenciaOpen Science ToolsJun 2026\n  PACE Data Access Training / Fish-PACE HackWeek (34 h)NOAA Fisheries & NASA PACE · Jan 2026\n  Active member · Code Club · Reproducible R code webinarSORTEE · 2025 – present"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Study area: San Antonio Bay and the San Matías Gulf, northern Patagonia\n\n\n\nSan Antonio Bay is a hypersaline, macrotidal coastal bay on the San Matías Gulf (Río Negro, Argentina). Tides empty and refill its channels twice a day, temperature swings strongly between seasons, and an artisanal fishery has worked its waters for decades.\nThat variability makes it a natural laboratory to ask how coastal communities are assembled, how stable they are, and how people and ecosystems are linked.\nFunctional diversity Community assembly Food webs Fisheries Oceanographic fronts"
-  },
-  {
     "objectID": "research.html#study-system",
     "href": "research.html#study-system",
     "title": "Research",
-    "section": "",
-    "text": "Study area: San Antonio Bay and the San Matías Gulf, northern Patagonia\n\n\n\nSan Antonio Bay is a hypersaline, macrotidal coastal bay on the San Matías Gulf (Río Negro, Argentina). Tides empty and refill its channels twice a day, temperature swings strongly between seasons, and an artisanal fishery has worked its waters for decades.\nThat variability makes it a natural laboratory to ask how coastal communities are assembled, how stable they are, and how people and ecosystems are linked.\nFunctional diversity Community assembly Food webs Fisheries Oceanographic fronts"
+    "section": "Study system",
+    "text": "Study system\n\n\n\n\nStudy area: San Antonio Bay and the San Matías Gulf, northern Patagonia\n\n\n\nSan Antonio Bay is a hypersaline, macrotidal coastal bay on the San Matías Gulf (Río Negro, Argentina). Tides empty and refill its channels twice a day, temperature swings strongly between seasons, and an artisanal fishery has worked its waters for decades.\nThat variability makes it a natural laboratory to ask how coastal communities are assembled, how stable they are, and how people and ecosystems are linked.\n\nFunctional diversity Community assembly Food webs Fisheries Oceanographic fronts"
   },
   {
     "objectID": "research.html#research-lines",
     "href": "research.html#research-lines",
     "title": "Research",
     "section": "Research lines",
-    "text": "Research lines\n\n  \n  \n    In reviewPhD · chapter 1\n    Persistent functional structure in a variable bay\n    Species come and go with the seasons, yet the functional structure of the fish assemblage persists. Using null models, β-diversity and functional trajectories, we show it emerges from hierarchical environmental filtering and ontogenetic turnover.\n    Barrena et al. · Ecology and Evolution (in review)\n  \n\n\n\n  \n  \n    In preparationPhD · chapter 3\n    Who eats whom: trophic ecology of coastal fishes\n    Diet analyses of the dominant coastal fishes, grouped into predator guilds and prey functional groups, reveal how the food web is organised and how opportunistic predators respond to new prey such as the invasive green crab.\n  \n\n\n\n  \n  \n    PublishedPhD · chapter 4\n    The fish assemblage and the artisanal fishery through time\n    Comparing current surveys with historical records to understand how the coastal fish assemblage and the catch of San Antonio Bay's artisanal fishers have changed, and how fishers perceive those changes.\n    Barrena et al. 2025 · Marine and Fishery Sciences · doi\n  \n\n\n\n  \n  \n    In preparationCollaboration · data & code\n    A hypersaline bay–gulf front\n    Hydrography and chlorophyll-a patterns across the San Antonio Bay – San Matías Gulf frontal system. My role: data curation, analysis workflow and a reproducible repository.\n    Saad et al. · GitHub repository\n  \n\n\n\n  \n  \n    Hackweek projectFish-PACE HackWeek 2026\n    A glimpse of food webs from space\n    Linking satellite-derived phytoplankton functional types (NASA PACE) with fish functional traits from NOAA bottom trawl surveys on the Northeast US Shelf, using RLQ analysis.\n    GitHub repository\n  \n\n\nOther lines and collaborations\n\n\n\nPlankton under marine heatwaves\nCollaboration · Marine Environmental Research (in press), Microbial Ecology (in review)\nHow warming, recurrent heatwaves and nutrient regimes shape coastal plankton production and respiration.\n\n\n\n\nParasites of the Patagonian blennie\nFolia Parasitologica 2025 · BSc thesis\nAcanthocephalan fauna of Eleginops maclovinus and how it varies with season and host size.\n\n\n\n\nPacific oyster in northern Patagonia\nMarine and Fishery Sciences\nDistribution, abundance and size structure of the invasive Magallana gigas along 180 km of coast.\n\n\n\n\nResearch networks\nRIDPA · μSudAqua · Arrecifes & Costas Patagonia\nFish Diversity Indicators Network of Argentina; Coastal Oceanographic Observatories (Río Negro node); Patagonian coastal ecology working group."
+    "text": "Research lines\n\n  \n  \n    In reviewPhD · chapter 1\n    Persistent functional structure in a variable bay\n    Species come and go with the seasons, yet the functional structure of the fish assemblage persists. Using null models, β-diversity and functional trajectories, we show it emerges from hierarchical environmental filtering and ontogenetic turnover.\n    Barrena et al. · Ecology and Evolution (in review)\n  \n\n\n\n  \n  \n    In preparationPhD · chapter 3\n    Who eats whom: trophic ecology of coastal fishes\n    Diet analyses of the dominant coastal fishes, grouped into predator guilds and prey functional groups, reveal how the food web is organised and how opportunistic predators respond to new prey such as the invasive green crab.\n  \n\n\n\n  \n  \n    PublishedPhD · chapter 4\n    The fish assemblage and the artisanal fishery through time\n    Comparing current surveys with historical records to understand how the coastal fish assemblage and the catch of San Antonio Bay's artisanal fishers have changed, and how fishers perceive those changes.\n    Barrena et al. 2025 · Marine and Fishery Sciences · doi\n  \n\n\n\n  \n  \n    In preparationCollaboration · data & code\n    A hypersaline bay–gulf front\n    Hydrography and chlorophyll-a patterns across the San Antonio Bay – San Matías Gulf frontal system. My role: data curation, analysis workflow and a reproducible repository.\n    Saad et al. · GitHub repository\n  \n\n\n\n  \n  \n    Hackweek projectFish-PACE HackWeek 2026\n    A glimpse of food webs from space\n    Linking satellite-derived phytoplankton functional types (NASA PACE) with fish functional traits from NOAA bottom trawl surveys on the Northeast US Shelf, using RLQ analysis.\n    GitHub repository\n  \n\n\nOther lines & collaborations\n\n\n\nPlankton under marine heatwaves\nCollaboration · Marine Environmental Research (in press), Microbial Ecology (in review)\nHow warming, recurrent heatwaves and nutrient regimes shape coastal plankton production and respiration.\n\n\n\n\nParasites of the Patagonian blennie\nFolia Parasitologica 2025 · BSc thesis\nAcanthocephalan fauna of Eleginops maclovinus and how it varies with season and host size.\n\n\n\n\nPacific oyster in northern Patagonia\nMarine and Fishery Sciences\nDistribution, abundance and size structure of the invasive Magallana gigas along 180 km of coast.\n\n\n\n\nResearch networks\nRIDPA · μSudAqua · Arrecifes & Costas Patagonia\nFish Diversity Indicators Network of Argentina; Coastal Oceanographic Observatories (Río Negro node); Patagonian coastal ecology working group."
   },
   {
     "objectID": "research.html#publications",

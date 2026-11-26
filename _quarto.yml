@@ -42,8 +42,7 @@ website:
 
 format:
   html:
-    theme:
-      light: [flatly, styles.scss]
+    theme: [darkly, styles.scss]
     toc: false
     smooth-scroll: true
     link-external-newwindow: true

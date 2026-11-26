@@ -1,10 +1,14 @@
 ---
 title: "Teaching & Mentoring"
 subtitle: "Mathematics, open science and the next generation of marine biologists"
-title-block-banner: img/bg/fishers.jpg
 ---
 
-## University teaching
+```{=html}
+<div class="painting butter"><img src="img/bg/sunset-coast.jpg" alt="Painting of a sunset over San Antonio Bay"></div>
+```
+
+
+## University *teaching*
 
 ```{=html}
 <div class="timeline">
@@ -27,7 +31,7 @@ title-block-banner: img/bg/fishers.jpg
 </div>
 ```
 
-## Mentoring
+## *Mentoring*
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
@@ -63,7 +67,7 @@ artisanal fishing grounds and benthic fauna associated with polychaete
 aggregates.
 :::
 
-## Open science teaching
+## Open science *teaching*
 
 ::: card-item
 **From Messy Folders to Reproducible Research** · six-session workshop on organising research projects in R
@@ -74,11 +78,11 @@ See [Open Science](open-science.qmd) ·
 [workshop website](https://maibarrena7.github.io/from-caos-to-order/)
 :::
 
-## Outreach
+## *Outreach*
 
 ```{=html}
 <div class="split">
-  <img src="img/fieldwork.jpg" alt="Maité on a research boat in San Antonio Bay" style="max-height:520px;object-fit:cover">
+  <img src="img/fieldwork.jpg" alt="Maité on a research boat in San Antonio Bay" style="width:100%;max-height:520px;object-fit:cover;border-radius:6px">
   <div>
     <div class="card-item"><strong>"Beauty is on the inside": the ecological importance of parasites on Patagonian coasts</strong><p class="meta">Talk · World Oceans Week 2024, FACIMAR</p></div>
     <div class="card-item"><strong>Arrecifes &amp; Costas Patagonia</strong><p class="meta">Talk · World Oceans Week 2024, FACIMAR</p></div>

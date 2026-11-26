@@ -1,7 +1,6 @@
 ---
 title: "Curriculum Vitae"
 subtitle: "Maité Aneley Barrena · Marine Biologist · CONICET Doctoral Fellow"
-title-block-banner: img/bg/boat-wake.jpg
 ---
 
 <!-- When you add the PDF, save it as cv/CV_Barrena.pdf and uncomment the line below -->
@@ -10,7 +9,7 @@ title-block-banner: img/bg/boat-wake.jpg
 LABSE, FACIMAR–CIMAS–CONICET · San Antonio Oeste, Río Negro, Argentina ·
 [maibarrena7@gmail.com](mailto:maibarrena7@gmail.com)
 
-## Education
+## *Education*
 
 ```{=html}
 <div class="timeline">

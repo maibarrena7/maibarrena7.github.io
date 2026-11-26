@@ -1,85 +1,136 @@
 ---
 pagetitle: "Maité A. Barrena · Marine ecologist"
-page-layout: full
 title-block-style: none
+page-layout: full
 ---
 
-```{=html}
-<section class="hero" style="background-image:url('img/bg/sunset-coast.jpg');">
-  <div class="hero-inner">
-    <img class="hero-photo" src="img/profile.jpg" alt="Maité Barrena on a research boat in San Antonio Bay">
-    <h1>Maité A. Barrena</h1>
-    <div class="tagline">Marine ecologist · Open science instructor · Ocean data steward</div>
-    <div class="place">San Antonio Oeste, northern Patagonia, Argentina</div>
-    <div class="hero-links">
-      <a href="research.html">Research</a>
-      <a href="cv.html">CV</a>
-      <a href="https://github.com/maibarrena7">GitHub</a>
-      <a href="https://www.researchgate.net/profile/Maite-Barrena-3">ResearchGate</a>
-      <a href="https://www.linkedin.com/in/mait%C3%A9-barrena-706911390/">LinkedIn</a>
-      <a href="mailto:maibarrena7@gmail.com">Email</a>
-    </div>
-  </div>
-</section>
-```
+::: portada
 
-::: wrap
+<!-- ===================== HERO ===================== -->
+::: hero
 
-## Hi, I'm Mai 🌊
+::: hero-texto
+[Marine ecologist · Patagonia, Argentina]{.kicker}
 
-::: lead-text
+<h1 class="display">Maité<br>*Barrena*</h1>
+
+::: bajada
+I study how coastal fish and invertebrate communities of northern Patagonia are
+assembled and change through time, and how we can make ecological data
+[easier to trust and reuse]{.hl}.
+:::
+
+[Open to postdoctoral opportunities]{.hl-rose}
+
+<p style="margin-top:1.6rem">
+<a class="btn-pill" href="research.html">Research</a>
+<a class="btn-pill" href="cv.html">CV</a>
+<a class="btn-pill" href="https://github.com/maibarrena7">GitHub</a>
+<a class="btn-pill" href="https://www.researchgate.net/profile/Maite-Barrena-3">ResearchGate</a>
+<a class="btn-pill" href="https://www.linkedin.com/in/mait%C3%A9-barrena-706911390/">LinkedIn</a>
+<a class="btn-pill" href="mailto:maibarrena7@gmail.com">Email</a>
+</p>
+:::
+
+::: hero-divisor
+:::
+
+::: hero-side
+<div class="portrait"><img src="img/profile.jpg" alt="Maité Barrena smiling on a research boat in San Antonio Bay"></div>
+
+::: hero-datos
+::: dato
+[Papers]{.kicker}
+<p class="numero">8</p>
+<p class="detalle">published, in press &amp; in review</p>
+:::
+::: dato
+[Talks]{.kicker}
+<p class="numero">9</p>
+<p class="detalle">conference presentations</p>
+:::
+::: dato
+[Open science]{.kicker}
+<p class="numero">12</p>
+<p class="detalle">trainings &amp; certifications</p>
+:::
+::: dato
+[Mentoring]{.kicker}
+<p class="numero">3</p>
+<p class="detalle">students supervised</p>
+:::
+:::
+:::
+
+:::
+
+<!-- ===================== ABOUT ===================== -->
+::: bloque
+[01 · About]{.kicker}
+
+::: {}
+## Hi, I'm *Mai* 🌊
+
 I'm a marine ecologist (she/her) finishing my PhD at the National University of
 Comahue and a CONICET doctoral fellow at the **Faculty of Marine Sciences** and
 **CIMAS** in San Antonio Oeste, northern Patagonia.
-:::
 
 I study how coastal fish and invertebrate assemblages of **San Antonio Bay**
 are assembled and how they change through time: which species and traits pass
-the environmental filters of a highly variable bay, how they are connected in
-food webs, and how all of this relates to the local artisanal fishery.
+the [environmental filters]{.hl-aqua} of a highly variable bay, how they are
+connected in [food webs]{.hl-butter}, and how all of this relates to the local
+[artisanal fishery]{.hl-peach}.
 
-I also care deeply about **how** we do science. I trained as an open science
+I also care deeply about *how* we do science. I trained as an open science
 instructor at the LMU Open Science Center, I'm an Ocean Data Steward, and I'm
-moving toward **metascience in marine ecology**: studying how ecological data
-are collected, reported and shared, so they can be trusted and reused.
+moving toward [metascience in marine ecology]{.hl-lilac}: studying how
+ecological data are collected, reported and shared.
 
-[Open to postdoctoral opportunities]{.chip .chip-open}
+::: chips
 [Coastal community ecology]{.chip} [Functional diversity]{.chip}
-[Trophic ecology]{.chip} [Artisanal fisheries]{.chip}
-[Metascience]{.chip} [Reproducibility]{.chip} [FAIR data]{.chip} [R & Quarto]{.chip}
+[Trophic ecology]{.chip} [Artisanal fisheries]{.chip} [Metascience]{.chip}
+[Reproducibility]{.chip} [FAIR data]{.chip} [R & Quarto]{.chip}
+:::
+:::
+:::
 
+<!-- ===================== QUOTE + PAINTING ===================== -->
 ```{=html}
-<div class="stats">
-  <div class="stat"><div class="num">8</div><div class="lbl">papers &amp; manuscripts</div></div>
-  <div class="stat"><div class="num">9</div><div class="lbl">conference presentations</div></div>
-  <div class="stat"><div class="num">12</div><div class="lbl">open science trainings</div></div>
-  <div class="stat"><div class="num">3</div><div class="lbl">students mentored</div></div>
-</div>
-```
-
-## Where I work
-
-```{=html}
-<div class="affil">
-  <img src="img/logos/facimar.png" alt="Faculty of Marine Sciences, National University of Comahue">
-  <img src="img/logos/cimas.png" alt="CIMAS – Almirante Storni Center for Applied Research and Technology Transfer in Marine Resources" style="height:110px">
-</div>
-```
-
-<p class="centered" style="font-size:.95rem">
-Laboratory of Biodiversity and Ecosystem Services (LABSE) · Faculty of Marine Sciences (FACIMAR),
-National University of Comahue · CIMAS–CONICET
-</p>
-
-```{=html}
-<div class="band" style="background-image:url('img/bg/fishers.jpg');">
-  <div class="band-inner">
-    <p>Using Patagonian coastal systems as a natural laboratory for community ecology, and ecology as a laboratory for better science.</p>
+<div class="quote-band">
+  <img src="img/bg/fishers.jpg" alt="Painting of two artisanal fishers in a small orange boat in San Antonio Bay">
+  <div class="q">
+    <span class="kicker">San Antonio Bay</span>
+    <p>Patagonian coasts as a natural laboratory for community ecology, and ecology as a <em style="color:#9FD3C7">laboratory for better science</em>.</p>
   </div>
 </div>
 ```
 
-## Education
+<!-- ===================== WHERE I WORK ===================== -->
+::: bloque
+[02 · Affiliations]{.kicker}
+
+::: {}
+## Where I *work*
+
+Laboratory of Biodiversity and Ecosystem Services (LABSE) · Faculty of Marine
+Sciences (FACIMAR), National University of Comahue · CIMAS–CONICET ·
+San Antonio Oeste, Río Negro, Argentina.
+
+```{=html}
+<div class="affil">
+  <div class="tile"><img src="img/logos/facimar.png" alt="Faculty of Marine Sciences, National University of Comahue"></div>
+  <div class="tile"><img src="img/logos/cimas.png" alt="CIMAS – Almirante Storni Center for Applied Research and Technology Transfer in Marine Resources" style="height:95px"></div>
+</div>
+```
+:::
+:::
+
+<!-- ===================== EDUCATION ===================== -->
+::: bloque
+[03 · Education]{.kicker}
+
+::: {}
+## Academic *path*
 
 ```{=html}
 <div class="timeline">
@@ -88,34 +139,50 @@ National University of Comahue · CIMAS–CONICET
     <h4>PhD in Biology</h4>
     <p>Bariloche Regional University Centre, National University of Comahue · CONICET doctoral fellowship</p>
     <p><em>Fish and invertebrate assemblages of San Antonio Bay through time: drivers of their composition, trophic ecology and artisanal fishery.</em></p>
-    <p class="text-muted" style="font-size:.9rem">Supervisors: M.A. Narvarte &amp; R.A. González</p>
+    <p class="sup">Supervisors: M.A. Narvarte &amp; R.A. González</p>
   </div>
   <div class="tl-item">
     <div class="yr">2012 – 2022</div>
     <h4>BSc (Licentiate, 5-year degree) in Marine Biology</h4>
     <p>Faculty of Marine Sciences, National University of Comahue</p>
     <p><em>Seasonal and ontogenetic variation in the acanthocephalan community of the Patagonian blennie (Eleginops maclovinus) in San Antonio Bay.</em></p>
-    <p class="text-muted" style="font-size:.9rem">Supervisors: M.A. Narvarte &amp; J.S. Hernández-Orts</p>
+    <p class="sup">Supervisors: M.A. Narvarte &amp; J.S. Hernández-Orts</p>
   </div>
 </div>
 ```
+:::
+:::
 
-## Open science training
+<!-- ===================== OPEN SCIENCE ===================== -->
+::: bloque
+[04 · Open science]{.kicker}
+
+::: {}
+## Training & *communities*
 
 ```{=html}
 <div class="logo-wall">
-  <a class="logo-card" href="open-science.html"><img src="img/logos/lmu-osc.png" alt="LMU Open Science Center"><div class="lbl">Open Science Instructor Training &amp; Summer School</div><div class="yr">LMU Munich · 2026</div></a>
-  <a class="logo-card" href="open-science.html"><div class="txt-logo">BIH</div><div class="lbl">Meta-Science Summer School</div><div class="yr">Berlin Institute of Health at Charité · 2026</div></a>
-  <a class="logo-card" href="open-science.html"><img src="img/logos/ocean-data-steward.png" alt="Ocean Data Steward"><div class="lbl">Ocean Data Stewardship Training</div><div class="yr">Intertidal Agency · 2026</div></a>
-  <a class="logo-card" href="open-science.html"><img src="img/logos/irise.png" alt="iRISE"><div class="lbl">Train-the-Trainer: Reproducibility</div><div class="yr">iRISE · 2026</div></a>
-  <a class="logo-card" href="open-science.html"><img src="img/logos/sortee.png" alt="SORTEE"><div class="lbl">Member &amp; Code Club</div><div class="yr">SORTEE · 2025 – present</div></a>
-  <a class="logo-card" href="open-science.html"><img src="img/logos/pace.png" alt="NASA PACE"><div class="lbl">Fish-PACE HackWeek</div><div class="yr">NOAA Fisheries &amp; NASA PACE · 2026</div></a>
+  <a class="logo-card" href="open-science.html"><div class="tile"><img src="img/logos/lmu-osc.png" alt="LMU Open Science Center"></div><div class="lbl">Open Science Instructor Training &amp; Summer School</div><div class="yr">LMU Munich · 2026</div></a>
+  <a class="logo-card" href="open-science.html"><div class="tile"><div class="txt-logo">BIH · Charité</div></div><div class="lbl">Meta-Science Summer School</div><div class="yr">Berlin · 2026</div></a>
+  <a class="logo-card" href="open-science.html"><div class="tile"><img src="img/logos/ocean-data-steward.png" alt="Ocean Data Steward"></div><div class="lbl">Ocean Data Stewardship Training</div><div class="yr">Intertidal Agency · 2026</div></a>
+  <a class="logo-card" href="open-science.html"><div class="tile"><img src="img/logos/irise.png" alt="iRISE"></div><div class="lbl">Train-the-Trainer: Reproducibility</div><div class="yr">iRISE · 2026</div></a>
+  <a class="logo-card" href="open-science.html"><div class="tile"><img src="img/logos/pace.png" alt="NASA PACE"></div><div class="lbl">Fish-PACE HackWeek</div><div class="yr">NOAA Fisheries &amp; NASA PACE · 2026</div></a>
+  <a class="logo-card" href="open-science.html"><div class="tile"><img src="img/logos/sortee.png" alt="SORTEE"></div><div class="lbl">Member &amp; Code Club</div><div class="yr">SORTEE · 2025 – present</div></a>
 </div>
 ```
 
+<a class="btn-pill" href="open-science.html">More on open science →</a>
+:::
+:::
+
+<!-- ===================== FUN FACT ===================== -->
+::: bloque
+[05 · Fun fact]{.kicker}
+
 ::: funfact
-Fun fact: when I started my degree in marine biology I said
-"I'm never going to work with fish, they smell". 😂
+When I started my degree in marine biology I said "I'm never going to work
+with fish, they smell". 😂
+:::
 :::
 
 :::

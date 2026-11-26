@@ -1,230 +1,330 @@
 /*-- scss:defaults --*/
-$green-dark:  #2E6F40;
-$green-mid:   #6AA84F;
-$green-light: #CFE8C3;
-$sand:        #FAF8F3;
-$ink:         #1F2A24;
-$sea:         #1D4E6B;
+// =============================================================================
+// Maité Barrena · personal site
+// Powdery petrol green + pastel "popurrí" accents. Editorial serif titles.
+// Sister theme of the "From Messy Folders to Reproducible Research" workshop site.
+// =============================================================================
 
-$body-bg: $sand;
-$body-color: $ink;
-$primary: $green-dark;
-$link-color: $green-dark;
-$navbar-bg: $sand;
-$navbar-fg: $ink;
-$navbar-hl: $green-mid;
-$footer-bg: $sand;
+// ---- Palette -----------------------------------------------------------------
+$petrol:       #16302F;   // base background
+$petrol-2:     #1C3B39;   // surfaces (cards)
+$petrol-3:     #234643;   // hover
+$line:         #35524F;   // hairlines
+$text:         #EEE9DF;   // warm white
+$text-soft:    #A9BBB6;
+$aqua:         #9FD3C7;   // main accent: pastel petrol
+$aqua-light:   #C7E7DF;
+$sage:         #CFE8C3;
+$mint:         #B5E3C0;
+$sand:         #DCC6A3;
+$rose:         #F4C6D0;
+$butter:       #F3E3A2;
+$lilac:        #D8CCF0;
+$peach:        #F6CDB4;
+$cream:        #F4EFE4;
 
-$font-family-sans-serif: "Source Sans 3", system-ui, sans-serif;
-$headings-font-family: "Fraunces", Georgia, serif;
-$headings-font-weight: 600;
+// ---- Fonts ---------------------------------------------------------------------
+$serif: '"Playfair Display"', Georgia, serif;
+$sans:  '"Inter"', system-ui, sans-serif;
+$mono:  '"IBM Plex Mono"', ui-monospace, monospace;
+
+$body-bg: $petrol;
+$body-color: $text;
+$primary: $aqua;
+$secondary: $text-soft;
+$link-color: $aqua;
+$headings-color: $text;
+$headings-font-family: $serif;
+$headings-font-weight: 400;
+$font-family-sans-serif: $sans;
+$font-family-monospace: $mono;
+$font-weight-bold: 600;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+
+$navbar-bg: transparent;
+$navbar-fg: $text-soft;
+$navbar-hl: $aqua;
+$footer-bg: transparent;
+$footer-fg: $text-soft;
+$border-color: $line;
+$dropdown-bg: $petrol-2;
+$dropdown-link-color: $text;
+$input-bg: $petrol-2;
+$code-color: $sage;
+$code-bg: $petrol-2;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
-.navbar { border-bottom: 2px solid $green-light; }
-.navbar-title { font-family: $headings-font-family; }
-
-h2 {
-  border-bottom: none;
-  position: relative;
-  padding-bottom: .35rem;
-  margin-top: 2.6rem;
-  &::after {
-    content: "";
-    position: absolute; left: 0; bottom: 0;
-    width: 3rem; height: 3px;
-    background: $green-mid;
-    border-radius: 2px;
-  }
+// ---- Powdery background: soft gradients + grain ------------------------------
+body {
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(159, 211, 199, 0.09), transparent 55%),
+    radial-gradient(ellipse at 90% 100%, rgba(244, 198, 208, 0.05), transparent 50%),
+    $petrol;
+  background-attachment: fixed;
+  overflow-x: hidden;
 }
-.centered h2::after { left: 50%; transform: translateX(-50%); }
-.centered { text-align: center; }
-
-/* ---------- Hero (home) ---------- */
-.hero {
-  position: relative;
-  min-height: 78vh;
-  display: flex; align-items: center; justify-content: center;
-  background-size: cover; background-position: center;
-  color: white; text-align: center;
-  width: 100vw; left: 50%; margin-left: -50vw; margin-top: -1rem;
-  &::before {
-    content: ""; position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(15,35,30,.25) 0%, rgba(15,35,30,.55) 100%);
-  }
-  .hero-inner { position: relative; z-index: 1; padding: 3rem 1rem; max-width: 760px; }
-  .hero-photo {
-    width: 190px; height: 190px; border-radius: 50%; object-fit: cover;
-    border: 5px solid rgba(255,255,255,.85);
-    box-shadow: 0 8px 30px rgba(0,0,0,.35);
-  }
-  h1 { color: white; font-size: 3rem; margin: 1.2rem 0 .3rem; text-shadow: 0 2px 12px rgba(0,0,0,.4); }
-  .tagline { font-size: 1.25rem; opacity: .95; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
-  .place { font-size: 1rem; opacity: .85; margin-top: .3rem; }
+body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.07;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMjAnIGhlaWdodD0nMjIwJz48ZmlsdGVyIGlkPSduJz48ZmVUdXJidWxlbmNlIHR5cGU9J2ZyYWN0YWxOb2lzZScgYmFzZUZyZXF1ZW5jeT0nMC44NScgbnVtT2N0YXZlcz0nMycgc3RpdGNoVGlsZXM9J3N0aXRjaCcvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPScxMDAlJyBoZWlnaHQ9JzEwMCUnIGZpbHRlcj0ndXJsKCNuKScvPjwvc3ZnPg==");
 }
-.hero-links {
-  margin-top: 1.4rem;
-  a {
-    display: inline-block; margin: .25rem;
-    padding: .45rem 1rem; border-radius: 999px;
-    background: rgba(255,255,255,.15); backdrop-filter: blur(4px);
-    border: 1px solid rgba(255,255,255,.6);
-    color: white; text-decoration: none; font-weight: 600;
-    &:hover { background: white; color: $green-dark; }
-  }
+#quarto-content, .nav-footer { position: relative; z-index: 1; }
+#quarto-header { z-index: 10; }
+body:has(.portada) #title-block-header { display: none; }
+
+strong, b { font-weight: 600; }
+p, li { font-weight: 300; }
+a { text-underline-offset: 3px; }
+
+// ---- Italics in titles = pastel accent ----------------------------------------
+h1 em, h2 em, h3 em, .display em { color: $aqua; font-style: italic; }
+
+// ---- Navbar ----------------------------------------------------------------------
+.navbar {
+  border-bottom: 1px solid $line;
+  backdrop-filter: blur(6px);
+  background: rgba(22, 48, 47, 0.86) !important;
+}
+.navbar-brand .navbar-title { font-family: $serif; font-size: 1.25rem; color: $text; }
+.navbar .nav-link { font-family: $mono; font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; }
+
+// ---- Page title block --------------------------------------------------------------
+.quarto-title-block .title {
+  font-family: $serif; font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3.4rem); line-height: 1.1;
+}
+.quarto-title-block .subtitle {
+  font-family: $mono; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: $aqua; margin-top: 0.8rem; font-weight: 400;
+}
+header#title-block-header { border-bottom: 1px solid $line; padding-bottom: 1.5rem; margin-bottom: 2.5rem; }
+
+// ---- Content headings ---------------------------------------------------------------
+h1, h2, h3, h4 { font-weight: 400 !important; }
+h2 { font-size: 1.9rem; margin-top: 3rem; border-bottom: none; padding-bottom: 0; }
+h2::before { content: ""; display: block; width: 2.2rem; height: 1px; background: $aqua; margin-bottom: 0.9rem; }
+h3 { font-size: 1.35rem; font-style: italic; color: $aqua-light; }
+h4 { font-family: $serif; }
+
+// ---- Kicker labels like "01 · ABOUT" -----------------------------------------------
+.kicker { font-family: $mono; font-size: 0.74rem; letter-spacing: 0.24em; text-transform: uppercase; color: $aqua; font-weight: 400; }
+.kicker::before { content: "— "; }
+.meta { font-family: $mono; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: $text-soft; font-weight: 400; }
+
+// ---- Pastel highlighters: [text]{.hl} {.hl-rose} {.hl-butter} {.hl-lilac} {.hl-peach} {.hl-aqua}
+%hl {
+  color: $petrol; padding: 0.02em 0.3em; border-radius: 0.2em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; font-weight: 400;
+}
+.hl { @extend %hl; background: $sage; }
+.hl-rose { @extend %hl; background: $rose; }
+.hl-butter { @extend %hl; background: $butter; }
+.hl-lilac { @extend %hl; background: $lilac; }
+.hl-peach { @extend %hl; background: $peach; }
+.hl-aqua { @extend %hl; background: $aqua-light; }
+
+// ---- Buttons ----------------------------------------------------------------------
+.btn-primary, .btn-pill {
+  display: inline-block; background: transparent; border: 1px solid $aqua; color: $aqua; border-radius: 999px;
+  font-family: $mono; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase;
+  padding: 0.55rem 1.2rem; margin: 0.25rem 0.3rem 0.25rem 0; text-decoration: none;
+  &:hover, &:focus { background: $aqua; border-color: $aqua; color: $petrol; }
 }
 
-/* ---------- Banner for subpages (Quarto title-block-banner) ---------- */
-.quarto-title-banner {
-  background-size: cover !important;
-  background-position: center !important;
-  position: relative;
-  padding: 5.5rem 0 3.5rem !important;
-  &::before { content: ""; position: absolute; inset: 0; background: rgba(15,35,30,.38); }
-  .quarto-title { position: relative; z-index: 1; }
-  .title { color: white !important; font-size: 3rem; text-shadow: 0 2px 12px rgba(0,0,0,.45); }
-  .subtitle, .description { color: white !important; opacity: .95; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
-}
-
-/* ---------- Content blocks ---------- */
-.lead-text { font-size: 1.18rem; line-height: 1.65; }
-
+// ---- Chips (pastel popurrí) --------------------------------------------------------
 .chip {
-  display: inline-block;
-  background: $green-light; color: $green-dark;
-  padding: .2rem .75rem; border-radius: 999px;
-  margin: .15rem; font-size: .9rem;
+  display: inline-block; color: $petrol; padding: 0.15rem 0.7rem; border-radius: 999px;
+  margin: 0.15rem; font-size: 0.85rem; font-weight: 400; background: $sage;
 }
-.chip-open { background: $green-dark; color: white; }
+.chips .chip:nth-child(6n+1) { background: $aqua-light; }
+.chips .chip:nth-child(6n+2) { background: $rose; }
+.chips .chip:nth-child(6n+3) { background: $butter; }
+.chips .chip:nth-child(6n+4) { background: $lilac; }
+.chips .chip:nth-child(6n+5) { background: $peach; }
+.chips .chip:nth-child(6n+6) { background: $sage; }
 
+// ---- Status badges --------------------------------------------------------------------
 .badge-status {
-  display: inline-block; font-size: .75rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: .04em;
-  padding: .1rem .55rem; border-radius: 4px; margin-right: .4rem;
-  background: $green-light; color: $green-dark;
-  &.review { background: #E8EEF3; color: $sea; }
-  &.prep { background: #F3EEE3; color: #7A5B1E; }
-  &.press { background: $green-mid; color: white; }
+  display: inline-block; font-family: $mono; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 0.12rem 0.55rem; border-radius: 3px; margin-right: 0.5rem; color: $petrol; background: $sage;
+  &.review { background: $lilac; }
+  &.prep { background: $butter; }
+  &.press { background: $peach; }
 }
 
-.stats {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 1rem; margin: 1.5rem 0;
-  .stat {
-    background: white; border-radius: 10px; padding: 1rem;
-    text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.07);
-    .num { font-family: $headings-font-family; font-size: 2.3rem; color: $green-dark; line-height: 1; }
-    .lbl { font-size: .9rem; color: lighten($ink, 30%); margin-top: .3rem; }
-  }
+// =============================================================================
+// HOME
+// =============================================================================
+.portada { max-width: 1180px; margin: 1.5rem auto 0; padding: 0 2rem; }
+
+.hero {
+  display: grid; grid-template-columns: 1.2fr 1px 0.8fr; gap: 3rem; align-items: center;
+  padding: 3rem 0 3.5rem; border-bottom: 1px solid $line;
+}
+.hero-divisor { background: $line; align-self: stretch; }
+.display {
+  font-family: $serif; font-weight: 400; font-size: clamp(3rem, 7vw, 5.2rem); line-height: 1.02;
+  margin: 1.2rem 0 1.4rem; color: $text;
+}
+.display::before { display: none; }
+.bajada { font-size: 1.15rem; color: $text-soft; max-width: 36rem; margin-bottom: 1.4rem; }
+.bajada p { font-weight: 300; }
+
+.hero-side { display: flex; flex-direction: column; align-items: center; gap: 2rem; }
+.portrait {
+  position: relative; width: min(290px, 78%);
+  img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; position: relative; z-index: 2;
+        display: block; }
+  &::before { content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: 1;
+              background: $rose; transform: translate(16px, 14px); }
+  &::after { content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: 0;
+             background: $aqua-light; transform: translate(-14px, -10px); }
+}
+.hero-datos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem 2rem; width: 100%; }
+.dato .kicker::before { content: ""; }
+.dato .numero { font-family: $serif; font-size: 2.8rem; line-height: 1; margin: 0.3rem 0 0.2rem; color: $text; }
+.dato .detalle { font-size: 0.85rem; color: $text-soft; margin: 0; }
+
+.bloque { display: grid; grid-template-columns: 13rem 1fr; gap: 2.5rem; padding: 3rem 0; border-bottom: 1px solid $line; }
+.bloque > .kicker { padding-top: 0.5rem; }
+.bloque h2 { margin-top: 0; }
+.bloque h2::before { display: none; }
+
+// ---- Paintings ------------------------------------------------------------------------
+.painting {
+  position: relative; margin: 1rem 12px 2.5rem 0;
+  img { width: 100%; height: 280px; object-fit: cover; border-radius: 6px; position: relative; z-index: 1; display: block; }
+  &::before { content: ""; position: absolute; inset: 0; border-radius: 6px; background: var(--offset, #{$butter});
+              transform: translate(12px, 12px); }
+  &.tall img { height: 420px; }
+  &.rose { --offset: #{$rose}; } &.lilac { --offset: #{$lilac}; } &.aqua { --offset: #{$aqua-light}; }
+  &.peach { --offset: #{$peach}; } &.sage { --offset: #{$sage}; }
 }
 
+.quote-band {
+  display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid $line;
+  img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; display: block; }
+  .q { padding: 3rem 2.5rem; display: flex; flex-direction: column; justify-content: center; background: $petrol-2; }
+  .q p { font-family: $serif; font-size: 1.6rem; line-height: 1.35; font-weight: 400; margin: 0.8rem 0 0; }
+}
+
+// ---- Cards ------------------------------------------------------------------------------
 .card-item {
-  background: white;
-  border-left: 4px solid $green-mid;
-  border-radius: 8px;
-  padding: .9rem 1.2rem;
-  margin-bottom: 1rem;
-  box-shadow: 0 1px 4px rgba(0,0,0,.06);
-  p { margin: .2rem 0; }
-  .meta { color: lighten($ink, 35%); font-size: .92rem; }
+  background: $petrol-2; border: 1px solid $line; border-left: 3px solid $aqua;
+  border-radius: 6px; padding: 1rem 1.2rem; margin-bottom: 1rem;
+  p { margin: 0.25rem 0; }
 }
+.grid > div:nth-child(5n+2) .card-item { border-left-color: $rose; }
+.grid > div:nth-child(5n+3) .card-item { border-left-color: $butter; }
+.grid > div:nth-child(5n+4) .card-item { border-left-color: $lilac; }
+.grid > div:nth-child(5n+5) .card-item { border-left-color: $peach; }
 
-/* Project card with figure */
+// Project with figure
 .project {
-  display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.6rem;
-  align-items: center;
-  background: white; border-radius: 12px; overflow: hidden;
-  box-shadow: 0 2px 10px rgba(0,0,0,.07);
-  margin: 1.8rem 0;
-  .project-fig { background: white; padding: .8rem; text-align: center;
+  display: grid; grid-template-columns: 1.1fr 1fr; align-items: stretch;
+  border: 1px solid $line; border-radius: 8px; overflow: hidden; margin: 1.8rem 0; background: $petrol-2;
+  .project-fig { background: $cream; padding: 1rem; display: flex; align-items: center; justify-content: center;
     img { max-height: 340px; width: auto; max-width: 100%; object-fit: contain; } }
-  .project-text { padding: 1.2rem 1.5rem 1.2rem 0;
-    h3 { margin-top: 0; font-size: 1.35rem; }
-    p { margin-bottom: .5rem; } }
-  &.flip { grid-template-columns: 1fr 1.1fr;
-    .project-fig { order: 2; }
-    .project-text { order: 1; padding: 1.2rem 0 1.2rem 1.5rem; } }
-  .meta { color: lighten($ink, 35%); font-size: .92rem; }
+  .project-text { padding: 1.6rem 1.8rem;
+    h3 { margin: 0.6rem 0 0.6rem; font-size: 1.4rem; color: $text; font-style: normal; }
+    p { margin-bottom: 0.6rem; } }
+  &.flip { grid-template-columns: 1fr 1.1fr; .project-fig { order: 2; } .project-text { order: 1; } }
+  .project-fig.photo { padding: 0; img { max-height: none; height: 100%; width: 100%; object-fit: cover; } }
+  .project-fig.tint-rose { background: $rose; } .project-fig.tint-butter { background: $butter; }
+  .project-fig.tint-lilac { background: $lilac; } .project-fig.tint-aqua { background: $aqua-light; }
+  .project-fig.tint-peach { background: $peach; }
 }
-@media (max-width: 800px) {
-  .project, .project.flip { grid-template-columns: 1fr;
-    .project-fig { order: 0; }
-    .project-text { padding: 0 1.2rem 1.2rem; } }
-}
+.project:nth-of-type(5n+1) { border-top: 4px solid $aqua-light; }
+.project:nth-of-type(5n+2) { border-top: 4px solid $rose; }
+.project:nth-of-type(5n+3) { border-top: 4px solid $butter; }
+.project:nth-of-type(5n+4) { border-top: 4px solid $lilac; }
+.project:nth-of-type(5n+5) { border-top: 4px solid $peach; }
 
-/* Logo wall */
+// ---- Logo wall: pastel tiles -----------------------------------------------------------
 .logo-wall {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 1.2rem; align-items: stretch; margin: 1.2rem 0 2rem;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: $line;
+  border: 1px solid $line; margin: 1.2rem 0 2rem;
   .logo-card {
-    background: white; border-radius: 10px; padding: 1rem;
-    box-shadow: 0 1px 4px rgba(0,0,0,.06);
-    display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
-    text-align: center; transition: transform .15s;
-    &:hover { transform: translateY(-3px); }
-    img { height: 72px; width: auto; max-width: 100%; object-fit: contain; margin-bottom: .6rem; }
-    .lbl { font-size: .85rem; line-height: 1.3; }
-    .yr { font-size: .78rem; color: lighten($ink, 40%); }
-    .txt-logo { height: 72px; display: flex; align-items: center; justify-content: center;
-      font-family: $headings-font-family; font-size: 1.5rem; color: $green-dark; margin-bottom: .6rem; }
+    background: $petrol; padding: 1.4rem 1.2rem; display: flex; flex-direction: column; align-items: center;
+    text-align: center; color: $text; text-decoration: none; transition: background .2s;
+    &:hover { background: $petrol-2; }
+    .tile { width: 100%; height: 110px; border-radius: 6px; display: flex; align-items: center; justify-content: center;
+            margin-bottom: 0.9rem; padding: .8rem; background: $cream; }
+    img { max-height: 78px; width: auto; max-width: 100%; object-fit: contain; }
+    .txt-logo { font-family: $serif; font-size: 1.5rem; color: $petrol; }
+    .lbl { font-size: 0.88rem; line-height: 1.35; font-weight: 300; }
+    .yr { font-family: $mono; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: $text-soft; margin-top: .4rem; }
   }
+  .logo-card:nth-child(6n+1) .tile { background: $aqua-light; }
+  .logo-card:nth-child(6n+2) .tile { background: $rose; }
+  .logo-card:nth-child(6n+3) .tile { background: $butter; }
+  .logo-card:nth-child(6n+4) .tile { background: $lilac; }
+  .logo-card:nth-child(6n+5) .tile { background: $peach; }
+  .logo-card:nth-child(6n+6) .tile { background: $sage; }
 }
 
-/* Timeline */
+.affil { display: flex; gap: 1.2rem; flex-wrap: wrap; margin: 1.4rem 0 .6rem;
+  .tile { border-radius: 6px; padding: 1rem 1.4rem; display: flex; align-items: center; background: $cream; }
+  .tile:nth-child(1) { background: $aqua-light; } .tile:nth-child(2) { background: $butter; }
+  img { height: 80px; width: auto; } }
+
+// ---- Timeline ---------------------------------------------------------------------------
 .timeline {
-  border-left: 3px solid $green-light; margin: 1.2rem 0 1.2rem .6rem; padding-left: 1.6rem;
-  .tl-item { position: relative; margin-bottom: 1.6rem;
-    &::before { content: ""; position: absolute; left: -2.15rem; top: .35rem;
-      width: 1rem; height: 1rem; border-radius: 50%;
-      background: $green-mid; border: 3px solid $sand; box-shadow: 0 0 0 2px $green-mid; }
-    .yr { font-size: .85rem; font-weight: 600; color: $green-mid; text-transform: uppercase; letter-spacing: .05em; }
-    h4 { margin: .15rem 0 .2rem; font-size: 1.15rem; }
-    p { margin: .1rem 0; } }
+  border-left: 1px solid $line; margin: 1.2rem 0 1.2rem .4rem; padding-left: 1.8rem;
+  .tl-item { position: relative; margin-bottom: 2rem;
+    &::before { content: ""; position: absolute; left: -2.18rem; top: .45rem; width: .75rem; height: .75rem;
+                border-radius: 50%; background: $aqua; }
+    &:nth-child(2)::before { background: $rose; } &:nth-child(3)::before { background: $butter; }
+    &:nth-child(4)::before { background: $lilac; }
+    .yr { font-family: $mono; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: $aqua; }
+    h4 { margin: .25rem 0 .3rem; font-size: 1.3rem; }
+    p { margin: .1rem 0; }
+    .sup { font-family: $mono; font-size: .7rem; letter-spacing: .08em; color: $text-soft; margin-top: .3rem; } }
 }
 
-/* Two-column split with image */
-.split {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; margin: 2rem 0;
-  img { width: 100%; border-radius: 12px; box-shadow: 0 4px 18px rgba(0,0,0,.12); }
-}
-@media (max-width: 800px) { .split { grid-template-columns: 1fr; } }
+// ---- Split -------------------------------------------------------------------------------
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; margin: 2rem 0; }
+.on-cream img, img.on-cream { background: $cream; border-radius: 6px; padding: .6rem; width: 100%; }
 
-/* Parallax-ish band */
-.band {
-  position: relative; background-size: cover; background-position: center;
-  min-height: 300px; display: flex; align-items: center; justify-content: center;
-  color: white; text-align: center; border-radius: 14px; margin: 2.5rem 0; overflow: hidden;
-  &::before { content: ""; position: absolute; inset: 0; background: rgba(15,35,30,.42); }
-  .band-inner { position: relative; z-index: 1; max-width: 640px; padding: 2rem; }
-  p { font-family: $headings-font-family; font-size: 1.5rem; line-height: 1.4; margin: 0; }
-  .small { font-family: $font-family-sans-serif; font-size: .95rem; opacity: .9; margin-top: .8rem; }
+// ---- Publications ------------------------------------------------------------------------
+.pub { padding: 1.1rem 0; border-bottom: 1px solid $line;
+  .pub-title { font-family: $serif; font-size: 1.15rem; margin: .45rem 0 .2rem; color: $text; }
+  .pub-authors { font-size: .92rem; font-weight: 300; color: $text-soft; }
+  .pub-venue { font-size: .9rem; font-style: italic; color: $aqua-light; }
+  .me { color: $text; font-weight: 500; }
 }
 
-.affil {
-  display: flex; gap: 2rem; justify-content: center; align-items: center; flex-wrap: wrap; margin: 1.5rem 0;
-  img { height: 90px; width: auto; }
+.funfact { border-left: 2px dashed $rose; padding-left: 1.2rem; margin: 0;
+  p { font-family: $serif; font-style: italic; font-size: 1.3rem; color: $text; font-weight: 400; } }
+
+// ---- Gallery & figures ------------------------------------------------------------------
+.viz-grid .quarto-figure img, .viz-grid img.figure-img { background: $cream; border-radius: 6px; padding: .5rem; }
+.painting-grid img.figure-img { height: 240px; width: 100%; object-fit: cover; border-radius: 6px; }
+figcaption, .figure-caption { color: $text-soft !important; font-size: .85rem; font-weight: 300; }
+
+// ---- Blog listing --------------------------------------------------------------------------
+.quarto-post .listing-title, .quarto-listing .listing-title { font-family: $serif; color: $text; }
+.quarto-post .thumbnail img { border-radius: 6px; }
+.listing-category, .quarto-category {
+  font-family: $mono !important; font-size: .64rem !important; letter-spacing: .12em; text-transform: uppercase;
+  color: $petrol !important; background: $aqua-light !important; border: none !important; border-radius: 999px !important; }
+.quarto-title-meta-heading { font-family: $mono; letter-spacing: .14em; color: $aqua !important; }
+
+// ---- Footer --------------------------------------------------------------------------------
+.nav-footer { border-top: 1px solid $line; font-family: $mono; font-size: 0.7rem; letter-spacing: 0.06em; }
+
+// ---- Responsive -----------------------------------------------------------------------------
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 2.5rem; }
+  .hero-divisor { display: none; }
+  .bloque { grid-template-columns: 1fr; gap: 1rem; }
+  .quote-band { grid-template-columns: 1fr; }
+  .logo-wall { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+  .project, .project.flip { grid-template-columns: 1fr; .project-fig { order: 0; } }
 }
-
-.pub {
-  padding: .8rem 0; border-bottom: 1px solid darken($sand, 6%);
-  .pub-title { font-weight: 600; }
-  .pub-authors { font-size: .95rem; }
-  .pub-venue { font-size: .92rem; color: lighten($ink, 30%); font-style: italic; }
-  .me { font-weight: 700; text-decoration: underline; text-decoration-color: $green-mid; }
+@media (max-width: 560px) {
+  .portada { padding: 0 1rem; }
+  .logo-wall { grid-template-columns: 1fr; }
 }
-
-.funfact {
-  border-left: 3px dashed $green-mid;
-  padding-left: 1rem; font-style: italic; color: lighten($ink, 20%);
-}
-
-.gallery-caption { font-size: .9rem; color: lighten($ink, 30%); }
-
-.wrap { max-width: 1000px; margin: 0 auto; padding: 0 1.2rem 2rem; }
-a.logo-card { color: inherit; text-decoration: none; }
-
-@media (max-width: 700px) { .logo-wall { grid-template-columns: repeat(2, 1fr); } }
-#title-block-header:empty { display:none; }
-body { overflow-x: hidden; }
-@media (max-width: 600px) { .hero h1 { font-size: 2.3rem; } .hero .place { font-size: .85rem; } .hero .tagline { font-size: 1.05rem; } }
