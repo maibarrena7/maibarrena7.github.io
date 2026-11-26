@@ -4,7 +4,7 @@ subtitle: "Mathematics, open science and the next generation of marine biologist
 ---
 
 ```{=html}
-<div class="painting butter"><img src="img/bg/sunset-coast.jpg" alt="Painting of a sunset over San Antonio Bay"></div>
+<div class="painting rose"><img src="img/bg/math-board.svg" alt="Chalkboard-style illustration of a function with its tangent line, the area under the curve, and calculus formulas"></div>
 ```
 
 
